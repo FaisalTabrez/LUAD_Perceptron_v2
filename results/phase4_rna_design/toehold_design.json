@@ -1,0 +1,10 @@
+{
+  "sensor_seq": "GCUAACCGAUGGGUUAGCGCGUCCGUAGGCACCAUG",
+  "trigger_seq": "AUGGCCUACGGAUCGCUAAA",
+  "dG_heterodimer": -35.0,
+  "dG_homodimer_B": -33.20000076293945,
+  "dG_score": 0.0,
+  "kozak": "ACCAUG",
+  "toehold_length": 12,
+  "stem_length": 18
+}

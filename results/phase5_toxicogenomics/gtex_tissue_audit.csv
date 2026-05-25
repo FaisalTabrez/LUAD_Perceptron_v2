@@ -1,0 +1,9 @@
+tissue,EPCAM,CXCL17,SRGN,circuit_fires,note
+Lung (alveolar),High,High,Low,True,TARGET — intended
+Colon (sigmoid),High,Moderate,Low,True,⚠ OFF-TARGET GI
+Kidney cortex,High,Low,Low,False,Low CXCL17 — partial safety
+Liver,Low,Low,Low,False,safe — low promoter
+Blood (immune),Absent,Absent,High,False,✓ safe — SRGN lock active
+Brain,Absent,Absent,Low,False,✓ safe — no promoters
+Heart,Low,Absent,Low,False,✓ safe — promoters absent
+Breast epithelium,High,Low,Low,False,Low CXCL17 — partial safety
